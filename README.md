@@ -130,6 +130,20 @@ python pca.py
 </pre>
 
 
+## Citation
+
+If you find this repository useful, please cite our paper.
+
+```
+@inproceedings{koa2026reasoning,
+  title={Reasoning on Time-Series for Financial Technical Analysis},
+  author={Kelvin J.L. Koa and Jan Chen and Yunshan Ma and Zheng Huanhuan and Tat-Seng Chua},
+  booktitle={The Fourteenth International Conference on Learning Representations},
+  year={2026}
+}
+```
+
+
 ## License & Acknowledgements
 This project is licensed under the MIT License. See `LICENSE` for details.
 
